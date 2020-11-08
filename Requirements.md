@@ -5,14 +5,14 @@
  <li> If approved for the preferred slot, booking status = OK. </li>
  <li> If rejected for the preferred slot, a message with the next available time has to be sent to that user by the admin (manual kind of   thing).</li>
 </ul>
-5. Admin needs a yearly report in which it is shown usage of equipment is shown, the name of users, revenue generated, etc are shown. This yearly report will be manually made but the admin should have the option to mail all the users that please provide us your achievements (publications) that you acquired working with the equipment.
-6. Admin wants the utility to see bookings details on a yearly basis or monthly basis.
-7. Admin can see the usage of a particular user.
-8. Admin can see the usage of particular equipment.
-9. Admin can generate a billing invoice for a user purchase.
-10. Admin can generate revenue of equipment for a particular period of time.
-11. (Optional) Admin and user can chat in remarks 
-12. (Optional) Asks for publication details i.e. if they achieved something significant by the time they are returning their item or any time later, they can add it with the details of the equipment issue.
+3. Admin needs a yearly report in which it is shown usage of equipment is shown, the name of users, revenue generated, etc are shown. This yearly report will be manually made but the admin should have the option to mail all the users that please provide us your achievements (publications) that you acquired working with the equipment.
+4. Admin wants the utility to see bookings details on a yearly basis or monthly basis.
+5. Admin can see the usage of a particular user.
+6. Admin can see the usage of particular equipment.
+7. Admin can generate a billing invoice for a user purchase.
+8. Admin can generate revenue of equipment for a particular period of time.
+9. (Optional) Admin and user can chat in remarks 
+10. (Optional) Asks for publication details i.e. if they achieved something significant by the time they are returning their item or any time later, they can add it with the details of the equipment issue.
 
 
 ### User (Customer) - 
