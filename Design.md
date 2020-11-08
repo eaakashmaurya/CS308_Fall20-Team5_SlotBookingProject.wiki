@@ -1,0 +1,77 @@
+## <center> The Slot Booking Project </center>
+
+### <center> Design Document </center>
+
+Version | Date | Author(s) | Description
+------- | ----- | ------------------------| ------------------- 
+v1.0    | 09/11/20 | Zaidan Bhat (B18040) | Initial version
+ | | | Aakash Maurya (B18042) | 
+ | | | Chandan Prakash (B18050) | 
+ | | | Kalyani Kumari (B18063) | 
+ | | | Mohit Kumar (B18072) | 
+
+
+
+#### Table of Contents
+1. Introduction <br>
+    1.1. Design Overview<br>
+    1.2. Intended Audience	<br>
+    1.3. References	<br>
+2. Detailed Design	<br>
+    2.1. Architecture	<br>
+            <uL> 
+                <li> Components </li>
+                <li> Interfaces	</li>
+            </ul>
+    2.2. Algorithms and Data Structures	<br>
+    2.3. External Data	<br>
+            <uL>
+                <li> Databases	</li>
+                <li> Files	</li>
+            </ul>
+    2.4. Performance	<br>
+    2.5. Test Scripts <br>
+
+### Introduction
+This project can be used to keep track of bookings done by customers and service providers. Service providers can use it as a tool to approve or reject a bookings. Customers can easily send a booking requestv and can easily keep track of their previous bookings. The project also aims to ease the booking related transactions both for users and service providers. 
+
+#### 1.1 Design Overview
+The product is based on a GUI interface developed using LAMP.User can login and book lab equipment.The administration will then approve or schedule a booking. Anyone can use this tool to keep track of all previous booking and related payments.
+This application has access level. **Admin** and **User**. The admin have super privilege to see all requests by users as the admin is responsilble to accept a booking or not. User can send a request to admin to book an equipment. User can see his/her previous bookings and details.   
+
+#### 1.2 Intended Audience
+This document is intended for software managers, coders and testers.
+
+#### 1.3 References
+
+[1] Dr. Padmanabhan Rajan, The User Slot Booking Project, IIT Mandi, 09/11/2020. <br>
+[2] What is LAMP?, https://techterms.com/definition/lamp <br>
+[3] What is Xampp? https://www.how2shout.com/linux/how-to-install-xampp-on-ubuntu-20-04-lts/ <br>
+[4] What is php? https://www.php.net/<br>
+[5] How to run a project in Xampp? https://bitnami.com/stack/xampp<br>
+
+### 2 Detailed Design
+For rapid implementation and future expansion, the LAMP technology is used as the platform for Slot Booking Project (Ref. [2]).
+
+#### 2.1 Architecture
+The Slot Booking Project architecture (Fig. 1) conforms to the multi-tier, service-oriented architecture of LAMP. (Ref. [3]).
+
+### Components
+1. User
+2. Admin 
+
+### Interfaces
+
+1. Customer Interface.
+2. Admin Interface. 
+
+#### 2.2 Algorithms and Data Structures
+There are no significant algorithms developed for this product. 
+More will be added here.
+
+#### 2.3 External Data
+Lorel ispum 
+
+#### 2.4 Performance
+ 
+#### 2.5 Test Scripts
