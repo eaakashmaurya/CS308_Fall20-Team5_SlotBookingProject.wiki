@@ -33,14 +33,14 @@ v1.0    | 09/11/20 | Zaidan Bhat (B18040) | Initial version
     2.5. Test Scripts <br>
 
 ### Introduction
-This project can be used to keep track of bookings done by customers and service providers. Service providers can use it as a tool to approve or reject a bookings. Customers can easily send a booking requestv and can easily keep track of their previous bookings. The project also aims to ease the booking related transactions both for users and service providers. 
+This project can be used to keep track of bookings done by customers and service providers. Service providers can use it as a tool to approve or reject bookings. Customers can easily send booking requests and can easily keep track of their previous bookings. The project also aims to ease the booking related transactions both for users and service providers. 
 
 #### 1.1 Design Overview
-The product is based on a GUI interface developed using LAMP.User can login and book lab equipment.The administration will then approve or schedule a booking. Anyone can use this tool to keep track of all previous booking and related payments.
-This application has access level. **Admin** and **User**. The admin have super privilege to see all requests by users as the admin is responsilble to accept a booking or not. User can send a request to admin to book an equipment. User can see his/her previous bookings and details.   
+The product is based on a GUI interface developed using LAMP. Users can log in and book lab equipment. The administration will then approve or schedule a booking. Anyone can use this tool to keep track of all previous booking and related payments.
+This application has an access level. **Admin** and **User**. The admin has a super privilege to see all requests by users as the admin is responsible to accept a booking or not. Users can send a request to the admin to book equipment. User can see his/her previous bookings and details.   
 
 #### 1.2 Intended Audience
-This document is intended for software managers, coders and testers.
+This document is intended for software managers, coders, and testers.
 
 #### 1.3 References
 
@@ -70,7 +70,7 @@ There are no significant algorithms developed for this product.
 More will be added here.
 
 #### 2.3 External Data
-Lorel ispum 
+Lorel Ipsum 
 
 #### 2.4 Performance
  
