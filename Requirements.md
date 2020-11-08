@@ -1,10 +1,10 @@
+
 ### Administrator - 
 1. Can log in and see pending requests of users.
-2. For every equipment, he/she can approve or reject a request
-<ul>
- <li> If approved for the preferred slot, booking status = OK. </li>
- <li> If rejected for the preferred slot, a message with the next available time has to be sent to that user by the admin (manual kind of   thing).</li>
-</ul>
+2. For every equipment, he/she can approve or reject a request<br>
+  2.1. If approved for the preferred slot, booking status = OK. <br>
+  2.2. If rejected for the preferred slot, a message with the next available time has to be sent to that user by the admin (manual kind of   thing).<br>
+
 3. Admin needs a yearly report in which it is shown usage of equipment is shown, the name of users, revenue generated, etc are shown. This yearly report will be manually made but the admin should have the option to mail all the users that please provide us your achievements (publications) that you acquired working with the equipment.
 4. Admin wants the utility to see bookings details on a yearly basis or monthly basis.
 5. Admin can see the usage of a particular user.
