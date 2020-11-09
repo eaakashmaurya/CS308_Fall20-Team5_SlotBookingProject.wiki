@@ -72,12 +72,6 @@ The Slot Booking Project architecture (Fig. 1) conforms to the multi-tier, servi
 2. Admin Interface. 
 
 #### 2.2 Algorithms and Data Structures
-There are no significant algorithms developed for this product. 
-More will be added here.
+An array of objects is used to store equipment details. Lab Facilities are considered as one object. With every facility, it has its own cost that also varies on user to user depending on external to the inner user. 
 
 #### 2.3 External Data
-Lorel Ipsum 
-
-#### 2.4 Performance
- 
-#### 2.5 Test Scripts
