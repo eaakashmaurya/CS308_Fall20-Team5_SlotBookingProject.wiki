@@ -59,16 +59,16 @@ This document is intended for software managers and designers, and for sales and
 _SlotBooking_ can be used by several users at the same time.  Users access it via a browser.  It is intended for novice users and hence has extensive online help and validation of data.The Lab administration use it as a tool to maintain their register for equipment uses and accpet/reject a booking by users.
 
 #### Features
-The front-desk module handles<br>
-    1. front-desk reservations<br>
-    2. front-desk checkin and checkout<br>
-    3. search for reservations, guests, etc<br>
+The user module handles<br>
+    1. request to book slots <br>
+    2. checkout their previous bookings <br>
+    3. maintain proper to book equipments sequencially <br>
 
-The guest module handes<br>
-    1. room availability<br>
-    2. reservation request with offline payment<br>
-    3. online reservation with online payment<br>
-    4. online cancellation and offline cancellation request<br>
+The admin module handes<br>
+    1. approve/reject request <br>
+    2. mainatin equipment history <br>
+    3. see particular user's history <br>
+    4. help in yearly auditing <br>
 
 ### 2.2. Users
 1. Managers
