@@ -56,6 +56,12 @@ For rapid implementation and future expansion, the LAMP technology is used as th
 #### 2.1 Architecture
 The Slot Booking Project architecture (Fig. 1) conforms to the multi-tier, service-oriented architecture of LAMP. (Ref. [3]).
 
+#### Entity - Relationship Diagram
+
+![ER-diagram](https://user-images.githubusercontent.com/45814442/98572692-e92aa380-22db-11eb-9103-ec929c1206e5.png)
+
+
+
 ### Components
 1. User
 2. Admin 
