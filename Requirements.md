@@ -3,7 +3,7 @@
 
 Version | Date | Author(s) | Description
 ------- | ----- | ------------------------| ------------------- 
-v1.0    | 09/11/20 | Zaidan Bhat (B18040) | Initial version
+v1.0    | 09/11/20 | Zaidan Bhat (B18040) |
  | | | Aakash Maurya (B18042) | 
  | | | Chandan Prakash (B18050) | 
  | | | Kalyani Kumari (B18063) | 
@@ -18,15 +18,10 @@ v1.0    | 09/11/20 | Zaidan Bhat (B18040) | Initial version
     2.1. Features and Function	<br>
             <uL> 
                 <li> Features </li>
-                <li> Functionss	</li>
+                <li> Functions	</li>
             </ul>
     2.2. Users <br>
-    2.3. Operating Environment	<br>
-            <uL>
-                <li> Hardware </li>
-                <li> Software </li>
-                <li> External </li>
-            </ul>
+
 3. Specific Requirements <br>
     3.1. External Interfaces<br>
     3.2. Performance Requirements<br>
@@ -35,7 +30,7 @@ v1.0    | 09/11/20 | Zaidan Bhat (B18040) | Initial version
 4. Appendix A 
 
 ## Introduction
-This project aims to book slots to use equipments in Lab.
+This project aims to create an online platform for online booking and management of equipment for C4DFED. Convenience and ease of use is the integral part of this platform. This is a PHP based website and uses SQL database to store and retrieve data. 
 
 ### 1.1. Need and Purpose
 With the wide-spread availability of PCs, laptops and smartphones, lab equipments users can book thier slots online. When it comes to give an yearly report, the lab management finds it typical to retrieve all informations of lab equipment uses. Hence, there is a need for an inexpensive, easy-to-use slot booking tool. <br>
