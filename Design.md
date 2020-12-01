@@ -75,3 +75,11 @@ The Slot Booking Project architecture (Fig. 1) conforms to the multi-tier, servi
 An array of objects is used to store equipment details. Lab Facilities are considered as one object. With every facility, it has its own cost that also varies on user to user depending on external to the inner user. 
 
 #### 2.3 External Data
+
+### Databases
+Database c4dfed_facility_booking have following tables-
+1. admin :- which stores the admin login details.
+2. equipment :- stores the equipment details such as name, model, cost, usertype, ratetype etc.
+3. record :- stores the booking record.
+4. user :- stores the user details such as id, name, email, usertype, password etc.
+5. login_details :- stores the user login details.
