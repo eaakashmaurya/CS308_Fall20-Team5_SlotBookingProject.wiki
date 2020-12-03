@@ -43,9 +43,9 @@ The _SlotBooking_ user-interface works with any of the following graphical brows
     5. Opera 2.3
 
 ## Instructions
-First clone the git repository to your local machine.
-Move the downloaded folder to htdocs folder.
-Start the Xampp by <u>sudo /opt/lampp/manager-linux-x64.run</u> command in terminal.
-Go to manage servers in xampp and start the Apache web server and MYSQL database.
-Make the database schema in PHPMyadmin.
-Open the index.php file in your browser. 
+First clone the git repository to your local machine.<br>
+Move the downloaded folder to htdocs folder.<br>
+Start the Xampp by <u>sudo /opt/lampp/manager-linux-x64.run</u> command in terminal.<br>
+Go to manage servers in xampp and start the Apache web server and MYSQL database.<br>
+Make the database schema in phpMyAdmin.<br>
+Open the index.php file in your browser.<br> 
